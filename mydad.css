@@ -8,7 +8,7 @@
     position: relative;
     height: 90vh;
     background-color: brown;
-    background: url(6451-Fathers-Day-HD-Title-Slide.webp);
+    background: url(images/6451-Fathers-Day-HD-Title-Slide.webp);
     background-position: center;
     background-size: cover;
     color: white;
@@ -337,7 +337,7 @@
 .footer-container{
   position: relative;
   padding: 10PX;
-  background: url(myo.jpg);
+  background: url(images/myo.jpg);
   height: 80vh;
   background-size: cover;
   background-position: center;
